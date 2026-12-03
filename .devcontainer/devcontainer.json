@@ -53,7 +53,7 @@
     // There is a package.json here, so installProjectDependencies stays at its
     // default (true): devbase runs `pnpm i` for us, reading the pnpm version off
     // devEngines.packageManager the same way CI does.
-    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:2": {}
+    "ghcr.io/centralnicgroup-opensource/rtldev-middleware-devcontainer-features/devbase:3": {}
   },
 
   "customizations": {
